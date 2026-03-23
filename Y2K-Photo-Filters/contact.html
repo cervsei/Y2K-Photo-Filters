@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Online Retro Photo Editor with Y2K</title>
+
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header>
+        <div class="wrapper">
+            <div class="header">
+                <a href="index.html" class="logo">
+                    <img src="./assets/img/logo.svg" alt="">
+                </a>
+                <div class="nav_menu">
+                    <a href="editor.html">Editor</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section>
+        <div class="wrapper">
+
+            <div class="title reveal">
+                <h1>Free Online Retro Photo Editor with Y2K</h1>
+            </div>
+            <div class="contact reveal">
+                <div class="title">
+                    <h2>Contact Us</h2>
+                </div>
+                <form id="myForm">
+                    <div class="form_content">
+                        <div class="input_box">
+                            <label>Name:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+
+                        <div class="input_box">
+                            <label>Email:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+
+                        <div class="input_box">
+                            <label>Message:</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                    </div>
+                    <button type="submit">Submit</button>
+                </form>
+
+                <div id="formResult" style="display:none; margin-top:20px; padding:15px; background:#f3f3f3; border-radius:6px;"></div>
+            </div>
+            <div class="contact_info reveal">
+                <h3>Report Issues</h3>
+                <p>Found a bug or technical issue?</p>
+                <a href="mailto:contact@gmail.com">contact@gmail.com</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 All rights reserved.</p>
+    </footer>
+    <script>
+        document.getElementById("myForm").addEventListener("submit", function(e) {
+            e.preventDefault();
+
+            const name = document.getElementById("name").value;
+            const email = document.getElementById("email").value;
+            const message = document.getElementById("message").value;
+
+            const result = document.getElementById("formResult");
+
+            result.innerHTML = `
+                                    <h3>Form content:</h3>
+                                    <p><strong>Name:</strong> ${name}</p>
+                                    <p><strong>Email:</strong> ${email}</p>
+                                    <p><strong>Message:</strong> ${message}</p>
+                                `;
+
+            result.style.display = "block";
+        });
+    </script>
+    <script src="./assets/js/main.js"></script>
+</body>
+
+</html>
